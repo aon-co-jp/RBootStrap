@@ -1,3 +1,3 @@
-source: aon-co-jp/RS-BootStrap
-commit: 03e432d9776a02a3b4fbdf52164d8b26025aa97b
-updated: 2026-11-27T06:13:10Z
+source: aon-co-jp/RBootStrap
+commit: 2434bda9937ab4ec227243cee50eeff4cdb17de7
+updated: 2026-12-02T05:53:40Z
