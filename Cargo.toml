@@ -11,5 +11,5 @@ repository = "https://github.com/aon-co-jp/RBootStrap"
 unsafe_code = "deny"
 
 [dependencies]
-rcss3 = { git = "https://github.com/aon-co-jp/RS-CSS" }
+rcss3 = { git = "https://github.com/aon-co-jp/RCSS" }
 
