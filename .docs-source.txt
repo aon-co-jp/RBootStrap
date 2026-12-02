@@ -1,3 +1,3 @@
 source: aon-co-jp/RBootStrap
-commit: 2434bda9937ab4ec227243cee50eeff4cdb17de7
-updated: 2026-12-02T05:53:40Z
+commit: 4f01619e73f64ac4dddb253782d3bc08e4b0eda9
+updated: 2026-12-02T06:10:02Z
