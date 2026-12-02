@@ -31,7 +31,7 @@ Rust。`rcss3`(RCSS)への依存以外、外部クレートなし。
 
 ## 使い方 / Usage
 
-`cargo run --example basic`(`examples/basic.rs`)を参照。依存 `rcss3` はGitHubの [RS-CSS](https://github.com/aon-co-jp/RS-CSS) から取得します。 / See `examples/basic.rs` (`cargo run --example basic`). The `rcss3` dependency is fetched from [RS-CSS](https://github.com/aon-co-jp/RS-CSS).
+`cargo run --example basic`(`examples/basic.rs`)を参照。依存 `rcss3` はGitHubの [RCSS](https://github.com/aon-co-jp/RCSS) から取得します。 / See `examples/basic.rs` (`cargo run --example basic`). The `rcss3` dependency is fetched from [RCSS](https://github.com/aon-co-jp/RCSS).
 
 ## ライセンス / License
 
