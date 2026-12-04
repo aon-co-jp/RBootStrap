@@ -8,7 +8,9 @@ use rcss3::Declaration;
 pub fn form_declarations(class: &str) -> Option<Vec<Declaration>> {
     let field = |extra: &[(&str, &str)]| {
         let mut v = vec![
+            decl("box-sizing", "border-box"),
             decl("display", "block"),
+            decl("min-width", "0"),
             decl("width", "100%"),
             decl("padding", "0.375rem 0.75rem"),
             decl("font-size", "1rem"),
@@ -46,6 +48,10 @@ mod tests {
     fn resolves_form_classes() {
         assert!(form_declarations("form-control").unwrap().iter().any(|d| d.property == "width" && d.value == "100%"));
         assert!(form_declarations("input-group").is_some());
+        // 幅 100% と内側の余白が足されて横にはみ出さないこと
+        for c in ["form-control", "form-select"] {
+            assert!(form_declarations(c).unwrap().iter().any(|d| d.property == "box-sizing" && d.value == "border-box"));
+        }
         assert_eq!(form_declarations("form-unknown"), None);
     }
 }

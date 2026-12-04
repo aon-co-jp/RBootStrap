@@ -122,6 +122,7 @@ pub fn span_width_percent(span: u8) -> f64 {
 pub fn grid_declarations(class: GridClass) -> Vec<Declaration> {
     match class {
         GridClass::Container => vec![
+            decl("box-sizing", "border-box"),
             decl("width", "100%"),
             decl("margin-left", "auto"),
             decl("margin-right", "auto"),
@@ -129,7 +130,7 @@ pub fn grid_declarations(class: GridClass) -> Vec<Declaration> {
             decl("padding-right", "0.75rem"),
         ],
         GridClass::ContainerFluid => {
-            vec![decl("width", "100%"), decl("padding-left", "0.75rem"), decl("padding-right", "0.75rem")]
+            vec![decl("box-sizing", "border-box"), decl("width", "100%"), decl("padding-left", "0.75rem"), decl("padding-right", "0.75rem")]
         }
         GridClass::Row => vec![
             decl("display", "flex"),
@@ -144,6 +145,7 @@ pub fn grid_declarations(class: GridClass) -> Vec<Declaration> {
 fn col_declarations(col: ColClass) -> Vec<Declaration> {
     match col.size {
         ColSize::Auto => vec![
+            decl("box-sizing", "border-box"),
             decl("flex", "0 0 auto"),
             decl("width", "auto"),
             decl("padding-left", "0.75rem"),
@@ -152,6 +154,7 @@ fn col_declarations(col: ColClass) -> Vec<Declaration> {
         ColSize::Span(n) => {
             let width = format!("{}%", trim_trailing_zeros(span_width_percent(n)));
             vec![
+                decl("box-sizing", "border-box"),
                 decl("flex", "0 0 auto"),
                 decl("width", &width),
                 decl("padding-left", "0.75rem"),

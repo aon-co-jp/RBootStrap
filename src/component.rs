@@ -90,6 +90,7 @@ pub fn button_declarations(class: ButtonClass) -> Vec<Declaration> {
     match class {
         ButtonClass::Base => vec![
             decl("display", "inline-block"),
+            decl("flex-shrink", "0"),
             decl("padding", "0.375rem 0.75rem"),
             decl("border-radius", "0.375rem"),
             decl("border", "1px solid transparent"),
