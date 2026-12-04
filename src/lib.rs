@@ -12,7 +12,9 @@
 //! フォーム/モーダル/ドロップダウン等の対話コンポーネントは未着手。
 
 pub mod component;
+pub mod form;
 pub mod grid;
+pub mod utility;
 
 pub use component::{
     button_declarations, card_declarations, navbar_declarations, parse_button_class, parse_card_class,
@@ -22,6 +24,9 @@ pub use grid::{
     grid_declarations, parse_col_class, parse_grid_class, span_width_percent, Breakpoint, ColClass, ColSize,
     GridClass,
 };
+
+pub use form::form_declarations;
+pub use utility::{heading_declarations, spacing_declarations};
 
 use rcss3::{Combinator, Declaration, MediaQuery, Rule, Selector, SelectorSegment, SimplePart};
 
@@ -41,7 +46,7 @@ pub fn resolve_class(class: &str) -> Option<Vec<Declaration>> {
     if let Some(navbar_class) = parse_navbar_class(class) {
         return Some(navbar_declarations(navbar_class));
     }
-    None
+    form_declarations(class).or_else(|| spacing_declarations(class)).or_else(|| heading_declarations(class))
 }
 
 /// クラス名1個を`rcss3::Rule`(セレクタ`.<class>` + 宣言列)に変換する。
