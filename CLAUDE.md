@@ -246,3 +246,7 @@ collapse/carousel等)。
 ## 2026-12-04 フォーム・余白・見出しのクラス / Form, spacing and heading classes
 **日本語**: `form-control`・`form-select`・`form-label`・`form-text`・`input-group`・`input-group-text`、余白(`m`/`p` + `t b s e x y` + `0`〜`5`、`m*-auto`)、`h1`〜`h6` を追加。試験29件成功。未対応: 余白のブレークポイント付き(`mt-md-3`)、入力欄のフォーカスの見た目。ブラウザでの見た目は未確認。
 **English**: Added `form-control`, `form-select`, `form-label`, `form-text`, `input-group`, `input-group-text`, spacing (`m`/`p` + `t b s e x y` + `0`-`5`, `m*-auto`) and `h1`-`h6`. 29 tests pass. Not yet: breakpoint spacing (`mt-md-3`) and focus styles. Appearance not checked in a browser.
+
+## 2026-12-04 横はみ出しの修正 / Fixed horizontal overflow
+**日本語**: ブラウザで確認すると、`container` と `form-control` が幅100%に内側の余白を足して横にはみ出していた。`box-sizing: border-box` を指定し、`btn` は並びの中で縮まないようにした。
+**English**: A browser check showed `container` and `form-control` overflowing horizontally (100% width plus padding). Added `box-sizing: border-box`, and `btn` no longer shrinks in flex rows.
