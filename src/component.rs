@@ -197,7 +197,7 @@ pub fn navbar_declarations(class: NavbarClass) -> Vec<Declaration> {
     }
 }
 
-fn decl(property: &str, value: &str) -> Declaration {
+pub(crate) fn decl(property: &str, value: &str) -> Declaration {
     Declaration { property: property.to_string(), value: value.to_string(), important: false }
 }
 
