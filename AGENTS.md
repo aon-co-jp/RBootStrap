@@ -23,3 +23,11 @@ Check keyboard navigation, Escape and focus restoration with the enhanced contro
 Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 Maintain existing README translations together. / 既存の各言語版 README を同期します。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+Compare a single approach with a hybrid and selective reuse. Explain the added maintenance cost for solo and team projects. Keep the following trial provisional. / 単独採用、併用、長所だけを取り入れる案を比較し、個人・チーム別に保守負担を示します。以下は未決の試行案です。
+
+Prefer native controls where keyboard tests pass. Enhance only missing behavior and test without scripts.
+
+キーボード試験を満たす標準部品を優先し、不足する動作だけ補強します。スクリプト無効時も確認します。

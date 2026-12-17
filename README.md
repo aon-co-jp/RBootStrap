@@ -185,3 +185,15 @@ Start with an HTML form usable without scripts. Prototype a Rust Signals modal a
 スクリプトなしで利用できる HTML フォームから始めます。Rnpm のカタログ候補として Rust の Signals でモーダルを試作する案です。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+Native HTML controls minimize dependencies. Signals allow custom interaction but add state and focus management.
+
+標準 HTML 部品は依存が少なく、Signals は独自操作に対応できる一方、状態とフォーカス管理が増えます。
+
+**Trial proposal / 試行案**
+
+Prefer native controls where keyboard tests pass. Enhance only missing behavior and test without scripts.
+
+キーボード試験を満たす標準部品を優先し、不足する動作だけ補強します。スクリプト無効時も確認します。
