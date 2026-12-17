@@ -250,3 +250,11 @@ collapse/carousel等)。
 ## 2026-12-04 横はみ出しの修正 / Fixed horizontal overflow
 **日本語**: ブラウザで確認すると、`container` と `form-control` が幅100%に内側の余白を足して横にはみ出していた。`box-sizing: border-box` を指定し、`btn` は並びの中で縮まないようにした。
 **English**: A browser check showed `container` and `form-control` overflowing horizontally (100% width plus padding). Added `box-sizing: border-box`, and `btn` no longer shrinks in flex rows.
+
+## RBootStrap — shared review / 共通レビュー
+
+Keep component markup independent of the host runtime.
+
+部品のマークアップをホストの実行環境から独立させます。
+
+Use the checks in [AGENTS.md](AGENTS.md) for Claude, ChatGPT and Codex. / Claude、ChatGPT、Codex で同じ確認手順を使います。
