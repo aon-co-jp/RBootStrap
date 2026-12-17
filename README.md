@@ -163,3 +163,9 @@ Apache-2.0 または MIT(どちらか選択)。 / Apache-2.0 OR MIT, at your opt
 ## 2026-12-04 横はみ出しの修正 / Fixed horizontal overflow
 **日本語**: ブラウザで確認すると、`container` と `form-control` が幅100%に内側の余白を足して横にはみ出していた。`box-sizing: border-box` を指定し、`btn` は並びの中で縮まないようにした。
 **English**: A browser check showed `container` and `form-control` overflowing horizontally (100% width plus padding). Added `box-sizing: border-box`, and `btn` no longer shrinks in flex rows.
+
+## Web runtime selection / Web実行方式
+
+Dynamic, request-dependent pages run on the native server with Hyper + Tokio. Static output, client-side interactive rendering and offline work use Rust WASM. Serve static HTML first and activate WASM only for interactive components. Reaxt `RenderMode::Auto` selects SSR for pages without interaction markers, hydration for event-marked pages and islands for island-marked pages; explicit route settings take precedence. RPoRea and RFaRea use the same server/client split. RHTML, RCSS, RJavaScript, RTypeScript and RBootStrap remain runtime-neutral parsers or generators.. No REST APIs.
+
+動的でリクエストごとの情報を使うページは、ネイティブサーバー上のHyper + Tokioで実行します。静的出力、ブラウザーでの対話描画、オフライン処理にはRust WASMを使います。静的HTMLを先に返し、対話部品に限ってWASMを起動します。Reaxtの`RenderMode::Auto`は操作属性のないページではSSR、イベント属性があるページではHydration、Island属性があるページではIslandsを選びます。ルートでの明示設定を優先します。RPoReaとRFaReaも同じサーバー・クライアント分担を使います。RHTML、RCSS、RJavaScript、RTypeScript、RBootStrapは実行環境に依存しないパーサーまたは生成器として保ちます。は対応対象外です。REST APIは実装しません。
