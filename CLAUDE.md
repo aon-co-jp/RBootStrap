@@ -258,3 +258,11 @@ Keep component markup independent of the host runtime.
 部品のマークアップをホストの実行環境から独立させます。
 
 Use the checks in [AGENTS.md](AGENTS.md) for Claude, ChatGPT and Codex. / Claude、ChatGPT、Codex で同じ確認手順を使います。
+
+## RBootStrap — proposal review / 設計案の確認
+
+Check keyboard navigation, Escape and focus restoration with the enhanced control enabled.
+
+拡張した部品でキーボード移動、Escape、フォーカス復帰を確認します。
+
+Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 [AGENTS.md](AGENTS.md)

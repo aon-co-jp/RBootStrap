@@ -177,3 +177,11 @@ Render a button with its original classes. Check its appearance before enabling 
 元のクラスを付けたボタンを描画し、対話処理の開始前に外観、開始後にキーボード操作を確認します。
 
 [PORTING.md](PORTING.md) · [POLICY.md](POLICY.md) · [AGENTS.md](AGENTS.md)
+
+## Design proposal / 設計案
+
+Start with an HTML form usable without scripts. Prototype a Rust Signals modal as an optional enhancement for the proposed Rnpm catalog.
+
+スクリプトなしで利用できる HTML フォームから始めます。Rnpm のカタログ候補として Rust の Signals でモーダルを試作する案です。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)

@@ -13,3 +13,13 @@ Keep component markup independent of the host runtime.
 部品のマークアップをホストの実行環境から独立させます。
 
 Keep API changes backward compatible and versionless. Do not introduce REST. Report checks run and checks skipped. Keep existing translations aligned. Ask before adding README.japan.md.
+
+## RBootStrap — proposal review / 設計案の確認
+
+Check keyboard navigation, Escape and focus restoration with the enhanced control enabled.
+
+拡張した部品でキーボード移動、Escape、フォーカス復帰を確認します。
+
+Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 Maintain existing README translations together. / 既存の各言語版 README を同期します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
