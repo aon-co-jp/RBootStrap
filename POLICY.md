@@ -29,3 +29,13 @@ Dynamic, request-dependent pages run on the native server with Hyper + Tokio. St
 Keep component markup independent of the host runtime.
 
 部品のマークアップをホストの実行環境から独立させます。
+
+## RBootStrap — design review / 設計審査
+
+Check keyboard navigation, Escape and focus restoration with the enhanced control enabled.
+
+拡張した部品でキーボード移動、Escape、フォーカス復帰を確認します。
+
+Use one versionless Cosmo graph with trusted operations or generated ConnectRPC. No REST. Before subgraph or Protobuf deployment, run `wgc subgraph check` in CI. Deprecate fields and verify zero usage before removal.
+
+通信には Cosmo の単一グラフと許可済み操作または生成した ConnectRPC を使い、REST と版別経路は設けません。サブグラフや Protobuf の配備前に CI で `wgc subgraph check` を実行します。項目は非推奨化し、利用ゼロを確認してから削除します。
