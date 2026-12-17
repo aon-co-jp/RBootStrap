@@ -153,6 +153,14 @@
 
 ## Web runtime selection / Web実行方式
 
-Dynamic, request-dependent pages run on the native server with Hyper + Tokio. Static output, client-side interactive rendering and offline work use Rust WASM. Serve static HTML first and activate WASM only for interactive components. Reaxt `RenderMode::Auto` selects SSR for pages without interaction markers, hydration for event-marked pages and islands for island-marked pages; explicit route settings take precedence. RPoRea and RFaRea use the same server/client split. RHTML, RCSS, RJavaScript, RTypeScript and RBootStrap remain runtime-neutral parsers or generators.. No REST APIs.
+Dynamic, request-dependent pages run on the native server with Hyper + Tokio. Static output, client-side interactive rendering and offline work use Rust WASM. Serve static HTML first and activate WASM only for interactive components. Reaxt `RenderMode::Auto` selects SSR for pages without interaction markers, hydration for event-marked pages and islands for island-marked pages; explicit route settings take precedence. RPoRea and RFaRea use the same server/client split. RHTML, RCSS, RJavaScript, RTypeScript and RBootStrap remain runtime-neutral parsers or generators. No REST APIs.
 
-動的でリクエストごとの情報を使うページは、ネイティブサーバー上のHyper + Tokioで実行します。静的出力、ブラウザーでの対話描画、オフライン処理にはRust WASMを使います。静的HTMLを先に返し、対話部品に限ってWASMを起動します。Reaxtの`RenderMode::Auto`は操作属性のないページではSSR、イベント属性があるページではHydration、Island属性があるページではIslandsを選びます。ルートでの明示設定を優先します。RPoReaとRFaReaも同じサーバー・クライアント分担を使います。RHTML、RCSS、RJavaScript、RTypeScript、RBootStrapは実行環境に依存しないパーサーまたは生成器として保ちます。は対応対象外です。REST APIは実装しません。
+動的でリクエストごとの情報を使うページは、ネイティブサーバー上のHyper + Tokioで実行します。静的出力、ブラウザーでの対話描画、オフライン処理にはRust WASMを使います。静的HTMLを先に返し、対話部品に限ってWASMを起動します。Reaxtの`RenderMode::Auto`は操作属性のないページではSSR、イベント属性があるページではHydration、Island属性があるページではIslandsを選びます。ルートでの明示設定を優先します。RPoReaとRFaReaも同じサーバー・クライアント分担を使います。RHTML、RCSS、RJavaScript、RTypeScript、RBootStrapは実行環境に依存しないパーサーまたは生成器として保ちます。REST APIは実装しません。
+
+## RBootStrap — migration checklist / 移行時の確認
+
+Render a button with its original classes. Check its appearance before enabling interaction and its keyboard behavior afterwards.
+
+元のクラスを付けたボタンを描画し、対話処理の開始前に外観、開始後にキーボード操作を確認します。
+
+Record the revision, environment, expected and actual results. / 対象コミット、環境、期待値、実測値を記録します。
