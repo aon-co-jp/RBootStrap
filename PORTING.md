@@ -176,3 +176,17 @@ Check keyboard navigation, Escape and focus restoration with the enhanced contro
 拡張した部品でキーボード移動、Escape、フォーカス復帰を確認します。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+Native HTML controls minimize dependencies. Signals allow custom interaction but add state and focus management.
+
+標準 HTML 部品は依存が少なく、Signals は独自操作に対応できる一方、状態とフォーカス管理が増えます。
+
+**Trial proposal / 試行案**
+
+Prefer native controls where keyboard tests pass. Enhance only missing behavior and test without scripts.
+
+キーボード試験を満たす標準部品を優先し、不足する動作だけ補強します。スクリプト無効時も確認します。
+
+Record the baseline, identical input, observed difference and reversal condition. / 基準構成、共通入力、実測差、元に戻す条件を記録します。
