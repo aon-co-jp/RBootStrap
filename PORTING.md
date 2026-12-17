@@ -164,3 +164,15 @@ Render a button with its original classes. Check its appearance before enabling 
 元のクラスを付けたボタンを描画し、対話処理の開始前に外観、開始後にキーボード操作を確認します。
 
 Record the revision, environment, expected and actual results. / 対象コミット、環境、期待値、実測値を記録します。
+
+## RBootStrap — proposed migration trial / 移行試験案
+
+Start with an HTML form usable without scripts. Prototype a Rust Signals modal as an optional enhancement for the proposed Rnpm catalog.
+
+Check keyboard navigation, Escape and focus restoration with the enhanced control enabled.
+
+スクリプトなしで利用できる HTML フォームから始めます。Rnpm のカタログ候補として Rust の Signals でモーダルを試作する案です。
+
+拡張した部品でキーボード移動、Escape、フォーカス復帰を確認します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
